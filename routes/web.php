@@ -1,5 +1,5 @@
 <?php
-
+// Routing Sistem Informasi Klinik Kampus - Ahmad Ramadhan (231011402464)
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
