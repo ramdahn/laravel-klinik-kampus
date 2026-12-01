@@ -32,6 +32,7 @@
         </div>
 
         <a href="{{ url('/klinik') }}" class="btn-back">« Kembali ke Halaman Utama Klinik</a>
+    <p style="margin-top:15px; font-size:12px; color:#666;">Layanan Darurat Kampus Siaga 24 Jam</p>
     </div>
 </body>
 </html>
